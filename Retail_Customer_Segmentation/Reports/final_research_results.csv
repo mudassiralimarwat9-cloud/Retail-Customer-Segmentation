@@ -1,0 +1,7 @@
+Experiment,ARI_Score
+Quantile vs K-Means ARI,0.31315562819670895
+3 months vs 6 months,0.4732994306296045
+6 months vs 12 months,0.4685612428329686
+3 months vs 12 months,0.2435323498765498
+Cleaning Policy A vs B,0.9230776510188766
+Bootstrap Average,0.7249392314761978

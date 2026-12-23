@@ -1,0 +1,6 @@
+Observation-window segmentation stability (ARI):
+           Comparison  ARI_Score  Common_Customers  Customers_A  Customers_B
+ 3 months vs 6 months   0.473299              2889         2889         3486
+6 months vs 12 months   0.468561              3486         3486         4264
+3 months vs 12 months   0.243532              2889         2889         4264
+ARI equals 1 for identical partitions and is near 0 for chance-level agreement. Scores are computed only on customers active in both windows.

@@ -1,0 +1,4 @@
+Comparison,ARI_Score,Common_Customers,Customers_A,Customers_B
+3 months vs 6 months,0.4732994306296045,2889,2889,3486
+6 months vs 12 months,0.4685612428329686,3486,3486,4264
+3 months vs 12 months,0.2435323498765498,2889,2889,4264

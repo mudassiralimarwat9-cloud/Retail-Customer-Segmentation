@@ -1,0 +1,7 @@
+Step,Rows_Remaining,Rows_Removed
+Raw source rows,541909,0
+After exact-duplicate removal,536641,5268
+After missing CustomerID removal,401604,135037
+After cancellation removal,392732,8872
+After non-positive quantity removal,392732,0
+After non-positive price removal,392692,40

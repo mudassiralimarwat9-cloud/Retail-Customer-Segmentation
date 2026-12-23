@@ -1,0 +1,10 @@
+Metric,Value
+Original Rows,541909.0
+Clean Rows,392692.0
+Removed Rows,149217.0
+Unique Customers,4338.0
+Distinct Invoices,18532.0
+Total Sales,8887208.89
+Missing Customer IDs Remaining,0.0
+Non-positive Quantities Remaining,0.0
+Non-positive Prices Remaining,0.0

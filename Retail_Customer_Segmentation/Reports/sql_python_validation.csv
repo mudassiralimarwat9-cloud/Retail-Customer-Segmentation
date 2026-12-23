@@ -1,0 +1,6 @@
+Metric,Maximum_Difference,Status
+Customer count,0.0,Exact match
+Recency (calendar days),0.0,Exact match
+Frequency,0.0,Exact match
+Monetary,0.0010000000000331966,Rounding difference
+Total sales (£),0.0040000006556510925,Exact match
